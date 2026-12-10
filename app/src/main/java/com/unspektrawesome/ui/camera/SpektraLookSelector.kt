@@ -68,9 +68,7 @@ private enum class LookSection(val label: String) {
 }
 private val exposureCards = listOf("Center weighted", "Median")
 
-private val filmCards = SpektraFilmParams.FILM_LABELS.withIndex().filterNot {
-    it.value in setOf("Fujifilm Provia 100F", "Fujifilm Velvia 100", "Kodak Kodachrome 64", "Kodak Ektachrome 100")
-}
+private val filmCards = SpektraFilmParams.FILM_LABELS.withIndex().toList()
 private val filmCardLabels = filmCards.map { it.value }
 
 @Composable
